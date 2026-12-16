@@ -4426,8 +4426,8 @@ const predictions = [
     "date": "2025-01-01",
     "due": "2025",
     "title": "In 2025, AI agents will still be unreliable except perhaps in very narrow use cases.",
-    "status": "hit",
-    "note": "The best agent in TheAgentCompany paper finished 30.3% of 175 simulated workplace tasks on its own. In December, GPT-5.2 Thinking scored 98.7% on a focused telecom support test and 55.6% on a software engineering test. The tests differ, but the strong result in one specialty fits the exception Marcus allowed.",
+    "status": "unclear",
+    "note": "Marcus allowed exceptions for “very narrow use cases” without defining where narrow ends. In December 2025, GPT-5.2 Thinking scored 98.7% on telecom support and 55.6% on a software engineering test. Neither result tells us which tasks he would count.",
     "source": [
       "Marcus on AI · 2025 forecast #9",
       "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
@@ -4445,7 +4445,8 @@ const predictions = [
       "OpenAI · GPT-5.2, December 2025 evaluations",
       "https://openai.com/index/introducing-gpt-5-2/"
     ],
-    "alternateOutcome": true
+    "alternateOutcome": true,
+    "previous": "hit"
   },
   {
     "person": "gary",
@@ -4575,7 +4576,7 @@ const predictions = [
     "due": "GPT-5 debut",
     "title": "GPT-5 will deliver a large jump in capability over GPT-4.",
     "status": "hit",
-    "note": "Marcus expected a big performance jump while arguing that familiar reasoning errors would persist. He even reused much of his GPT-4 essay to make that point. We scored the opening comparison on math and coding, where GPT-5 set records at launch. He gave no threshold for the size of the jump.",
+    "note": "Marcus gave no threshold for how much better GPT-5 had to be. We excluded this introductory comparison. The rest of the essay focused on whether familiar errors would persist.",
     "source": [
       "Marcus on AI · Expecting GPT-5",
       "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting-62e"
@@ -4585,7 +4586,7 @@ const predictions = [
       "https://openai.com/index/introducing-gpt-5/"
     ],
     "id": "gary-210",
-    "kind": "forecast",
+    "kind": "target",
     "short": "GPT-5 will far outperform GPT-4",
     "added": true,
     "capability": true
@@ -4692,6 +4693,174 @@ const predictions = [
     "short": "Optimus won’t beat the best human surgeons",
     "added": true,
     "capability": true
+  },
+  {
+    "person": "gary",
+    "date": "2019-09-10",
+    "due": "September 2029 or later",
+    "title": "Cars that can drive themselves in cities or in bad weather are at least ten years away.",
+    "status": "miss",
+    "note": "Marcus and Ernest Davis discussed removing the safety driver. We used the same public-access test as for Sam Altman. By June 2024, anyone in San Francisco could hail a Waymo with no driver on board. That settles the city part of the call. It leaves all-weather driving untested.",
+    "source": [
+      "Marcus & Davis · Rebooting AI, chapter 1",
+      "https://penguinrandomhousehighereducation.com/book/?isbn=9781524748265"
+    ],
+    "evidence": [
+      "Waymo · Public rides in San Francisco, June 2024",
+      "https://waymo.com/blog/2024/06/waymo-one-is-now-open-to-everyone-in-san-francisco/"
+    ],
+    "id": "gary-217",
+    "kind": "forecast",
+    "short": "Driverless city rides are at least a decade away",
+    "added": true,
+    "capability": true
+  },
+  {
+    "person": "gary",
+    "date": "2019-10-03",
+    "due": "No deadline",
+    "title": "GPT-style models without built-in knowledge won’t reliably keep track of what happens to objects in a story.",
+    "status": "miss",
+    "note": "Marcus used a boy finding a lost wallet as his example. We scored the ability to track objects as events unfold. In a 2026 study, models matched or beat 48 human readers on that task, even with invented object names. This test covers one part of understanding a story.",
+    "source": [
+      "Lex Fridman #43 · Wallet example, 1:15:30",
+      "https://www.youtube.com/watch?v=vNOTDn3D_RI&t=4530s"
+    ],
+    "evidence": [
+      "Drożdż & Heilbron · Following objects in stories",
+      "https://arxiv.org/abs/2608.18083"
+    ],
+    "id": "gary-218",
+    "kind": "forecast",
+    "short": "Language models will lose track of a simple story",
+    "added": true,
+    "capability": true,
+    "alternate": [
+      "Interview transcript · See 75–76 minutes",
+      "https://podcastshelf.com/en/podcasts/lex-fridman/gary-marcus/transcript"
+    ],
+    "judgedOn": "2026-12-16"
+  },
+  {
+    "person": "gary",
+    "date": "2019-10-21",
+    "due": "October 2039",
+    "title": "Within the next 20 years, machines won’t pass for human in conversation with a competent expert.",
+    "status": "open",
+    "note": "Marcus explicitly allowed that someone could be fooled for a few minutes. In a 2025 experiment, participants picked GPT-4.5 as the human 73% of the time when it adopted a persona. The chats lasted five minutes and the study didn’t require expert interrogators.",
+    "source": [
+      "Behavioral Scientist · Interview with Marcus",
+      "https://behavioralscientist.org/forget-the-robot-apocalypse-focus-on-building-more-useful-ai-a-qa-with-gary-marcus/"
+    ],
+    "evidence": [
+      "Jones & Bergen · Five-minute Turing tests",
+      "https://arxiv.org/abs/2503.23674"
+    ],
+    "id": "gary-219",
+    "kind": "forecast",
+    "short": "AI won’t fool an expert for another 20 years",
+    "added": true,
+    "capability": true
+  },
+  {
+    "person": "gary",
+    "date": "2020-08-22",
+    "due": "No deadline",
+    "title": "GPT-3 is unlikely to be an important step toward AI that can reason across tasks without separate training for each one.",
+    "status": "unclear",
+    "note": "Marcus and Ernest Davis questioned whether GPT-3 was a step toward AGI. OpenAI went on to fine-tune GPT-3 into InstructGPT, which could follow a wide range of instructions. The authors gave no way to measure how much that advanced general reasoning.",
+    "source": [
+      "Marcus & Davis · MIT Technology Review, GPT-3, Bloviator",
+      "https://www.technologyreview.com/2020/08/22/1007539/gpt3-openai-language-generator-artificial-intelligence-ai-opinion/"
+    ],
+    "evidence": [
+      "OpenAI · How GPT-3 became InstructGPT",
+      "https://openai.com/index/instruction-following/"
+    ],
+    "id": "gary-220",
+    "kind": "forecast",
+    "short": "GPT-3 probably isn’t a big step toward general reasoning",
+    "added": true,
+    "capability": true
+  },
+  {
+    "person": "gary",
+    "date": "2021-01-11",
+    "due": "No deadline",
+    "title": "Stories generated by GPT-2-style language models won’t hold together for an entire novel.",
+    "status": "unclear",
+    "note": "By 2026, models could write tens of thousands of words but still contradicted earlier facts, characters and rules of the story. How many continuity errors make a whole novel incoherent? Marcus gave no test for that.",
+    "source": [
+      "TechLifeSkills with Tanmay · Episode 41",
+      "https://www.youtube.com/watch?v=L1y2gvIugz0"
+    ],
+    "evidence": [
+      "ACL 2026 · Lost in Stories",
+      "https://aclanthology.org/2026.findings-acl.410/"
+    ],
+    "id": "gary-221",
+    "kind": "forecast",
+    "short": "AI stories won’t make sense at novel length",
+    "added": true,
+    "capability": true,
+    "alternate": [
+      "Gary Marcus AI Predictions · Interview excerpt",
+      "https://garymarcuspredictions.ai/p/tanmay-gpt2-wrong-avenue-2021/"
+    ]
+  },
+  {
+    "person": "gary",
+    "date": "2024-01-27",
+    "due": "End of 2025",
+    "title": "Progress in language models could plateau in 2024 or 2025 as high-quality training data runs short.",
+    "status": "miss",
+    "note": "In “Deep Learning Is Hitting a Wall” (2022), Marcus raised the possibility of diminishing returns. In 2024 he suggested a date for a plateau. We score that timing once. Through 2025, METR found that AI agents could tackle increasingly long tasks at a 50% success rate. Gemini also solved five of six International Math Olympiad problems. Neither result isolates the effect of adding more training data alone.",
+    "source": [
+      "Marcus on AI · January 2024, fifth point",
+      "https://garymarcus.substack.com/p/openais-got-99-problems-and-twitch"
+    ],
+    "evidence": [
+      "METR · Task length through 2025",
+      "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
+    ],
+    "id": "gary-222",
+    "kind": "forecast",
+    "short": "Language model progress could hit a wall by 2025",
+    "added": true,
+    "capability": true,
+    "alternate": [
+      "Nautilus · Deep Learning Is Hitting a Wall (2022)",
+      "https://nautil.us/deep-learning-is-hitting-a-wall-238440"
+    ],
+    "additionalEvidence": [
+      "Google DeepMind · 2025 Math Olympiad results",
+      "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    ]
+  },
+  {
+    "person": "gary",
+    "date": "2024-09-24",
+    "due": "No deadline",
+    "title": "Large language models are unlikely to lead to the medical discoveries people hope AI will make.",
+    "status": "unclear",
+    "note": "In 2025 Google reported that a Gemini-based system proposed targets for liver fibrosis that scientists tested in lab-grown tissue. Marcus didn’t say whether a lab finding would count or whether he meant a treatment shown to work in patients.",
+    "source": [
+      "Machine Learning Street Talk · Taming Silicon Valley",
+      "https://www.youtube.com/watch?v=o9MfuUoGlSw"
+    ],
+    "evidence": [
+      "Google Research · AI co-scientist and liver fibrosis",
+      "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/"
+    ],
+    "id": "gary-223",
+    "kind": "forecast",
+    "short": "LLMs won’t deliver the hoped-for medical discoveries",
+    "added": true,
+    "capability": true,
+    "alternate": [
+      "Gary Marcus AI Predictions · Interview excerpt",
+      "https://garymarcuspredictions.ai/p/mlst-2024-llm-wrong-avenue-not-agi-not-medical-discoveries/"
+    ]
   }
 ];
 
@@ -4953,7 +5122,7 @@ $('audit').onclick=()=>{
   const calls=scoped(), changes=calls.filter(x=>x.was||x.previous);
   const milestones=predictions.filter(x=>x.kind==='milestone').length;
   show(`<h2 id="modal-heading">What changed?</h2>
-  <p>Gary Marcus joins the board with ${predictions.filter(x=>x.person==='gary'&&x.kind!=='target').length} forecasts. We count his two warnings about hallucinations as one prediction. His forecast of rising electricity use stays in the archive because he gave no minimum increase.</p>
+  <p>Gary Marcus joins the board with ${predictions.filter(x=>x.person==='gary'&&x.kind!=='target').length} forecasts. We count his warnings about hallucinations once. We also group his 2022 essay on scaling with his 2024 forecast and score the timing he gave in 2024. The GPT-5 comparison and electricity forecast stay in the archive.</p>
   <p>The leaderboard now includes ${milestones} dated technical milestones. A million driverless taxis on the road counts. A date for subscribers to get a new feature stays out.</p>
   <p>Each deadline stands on its own. For example, Neuralink missed its target for a first human implant in 2023 even though it reached that milestone in 2024.</p>
   <h3>${scopes[$('scope').value]}</h3>
