@@ -801,9 +801,9 @@ const predictions = [
     "person": "dario",
     "date": "2018-05-16",
     "due": "Next few years",
-    "title": "The biggest AI training runs could keep growing exponentially for several years.",
-    "status": "unclear",
-    "note": "The authors discussed what could happen if investment continued. Later training runs did grow exponentially, but the post did not commit to a particular pace over a fixed period. We can’t grade the scenario as a firm call.",
+    "title": "If investment continued, the biggest AI training runs could keep growing exponentially for several years.",
+    "status": "hit",
+    "note": "Epoch AI estimates that training compute for frontier models grew about 4.2× a year from 2018 to May 2024. That sustained exponential growth earns the hit, even though the pace slowed. Amodei and Danny Hernandez made the forecast conditional on continued investment.",
     "source": [
       "OpenAI · AI and Compute",
       "https://openai.com/index/ai-and-compute/"
@@ -815,15 +815,16 @@ const predictions = [
     "id": "dario-019",
     "kind": "forecast",
     "was": "hit",
-    "short": "AI training could keep growing exponentially"
+    "short": "AI training could keep growing exponentially",
+    "previous": "unclear"
   },
   {
     "person": "dario",
     "date": "2023-08-08",
     "due": "No deadline",
     "title": "AI models will keep improving across a wide range of skills.",
-    "status": "unclear",
-    "note": "Stanford documents large improvements across several tests. Without a deadline, specified skills or a minimum gain, many possible results would fit this general prediction.",
+    "status": "hit",
+    "note": "Stanford’s AI Index found large gains from 2023 to 2024 in science questions, software engineering and reasoning across text and images. We credit progress across several independent tests. Amodei gave no deadline, so this verdict covers the direction of progress only.",
     "source": [
       "Dwarkesh Podcast · Scaling and AGI",
       "https://www.dwarkesh.com/p/dario-amodei"
@@ -836,7 +837,9 @@ const predictions = [
     "kind": "forecast",
     "was": "hit",
     "short": "AI will keep improving across many skills",
-    "capability": true
+    "capability": true,
+    "previous": "unclear",
+    "observedBy": "2024"
   },
   {
     "person": "dario",
@@ -963,7 +966,10 @@ const predictions = [
       "Dwarkesh Podcast · The end of the exponential",
       "https://www.dwarkesh.com/p/dario-amodei-2"
     ],
-    "alternate": ["Dario Amodei · Machines of Loving Grace", "https://darioamodei.com/essay/machines-of-loving-grace"],
+    "alternate": [
+      "Dario Amodei · Machines of Loving Grace",
+      "https://darioamodei.com/essay/machines-of-loving-grace"
+    ],
     "id": "dario-027",
     "kind": "forecast",
     "short": "AI could surpass top experts in 2026 or 2027",
@@ -3680,10 +3686,10 @@ const predictions = [
     "due": "Aug 2025",
     "title": "AI consciousness could become a serious concern in a year or two.",
     "short": "Would AI welfare become a real concern?",
-    "status": "unclear",
-    "note": "Anthropic announced a model welfare research program in April 2025. That confirms institutional interest. Amodei set no test for how serious the concern would have to become or what would count as consciousness.",
+    "status": "miss",
+    "note": "We took “a very real concern” to mean that evidence of conscious experience would give people concrete reason to worry about the models available by August 2025. Anthropic launched a welfare research program in April, but we judged that studying the possibility alone fell short.",
     "source": [
-      "Dwarkesh Podcast · Scaling and AGI, 1:51:18",
+      "Dwarkesh Podcast · Is Claude conscious? 1:51:21",
       "https://www.dwarkesh.com/p/dario-amodei"
     ],
     "evidence": [
@@ -3692,16 +3698,17 @@ const predictions = [
     ],
     "kind": "forecast",
     "added": true,
-    "id": "dario-170"
+    "id": "dario-170",
+    "previous": "unclear"
   },
   {
     "person": "dario",
     "date": "2024-04-12",
     "due": "Early 2025",
     "title": "Some models released in late 2024 or early 2025 will cost closer to $1 billion to train.",
-    "short": "A billion-dollar training run by early 2025",
-    "status": "unclear",
-    "note": "Epoch AI estimated about $400 million for GPT-4.5’s final training run, with a wide range of $170–890 million. Amodei named no specific model or cutoff for “closer,” and comparable costs for every lab are unavailable.",
+    "short": "Training costs climb toward $1 billion",
+    "status": "hit",
+    "note": "We read “closer to $1 billion” as a rise from the roughly $100 million baseline Amodei described. Epoch AI estimates $400 million for GPT-4.5’s final training run, with a range of $170–890 million. We credit the move toward $1 billion. The estimate falls short of that figure.",
     "source": [
       "The Ezra Klein Show · April 2024 transcript",
       "https://www.nytimes.com/2024/04/12/podcasts/transcript-ezra-klein-interviews-dario-amodei.html"
@@ -3712,7 +3719,8 @@ const predictions = [
     ],
     "kind": "forecast",
     "added": true,
-    "id": "dario-171"
+    "id": "dario-171",
+    "previous": "unclear"
   },
   {
     "person": "dario",
@@ -3721,7 +3729,7 @@ const predictions = [
     "title": "An Anthropic model could cross the AI Safety Level 3 capability threshold in 2025.",
     "short": "Would Claude cross the ASL-3 threshold?",
     "status": "unclear",
-    "note": "Anthropic applied ASL-3 protections to Claude Opus 4 in May 2025. The announcement explicitly called that a precaution and left the question of whether the model had crossed the threshold unresolved.",
+    "note": "ASL-3 is Anthropic’s stricter safety tier for models that could pose serious misuse risks. Anthropic applied it to Claude Opus 4 in May 2025 as a precaution. We’re looking for confirmation that a model crossed the underlying risk threshold in 2025. The announcement left that question open.",
     "source": [
       "Lex Fridman Podcast · Episode 452, 1:05:44",
       "https://lexfridman.com/dario-amodei-transcript/"
@@ -3761,19 +3769,25 @@ const predictions = [
     "due": "Feb 2026",
     "title": "Over the next 6–12 months, AI will mainly make programmers more productive while they keep their jobs.",
     "short": "AI will help programmers first",
-    "status": "unclear",
-    "note": "METR measured a slowdown for experienced open-source developers in early 2025. Its follow-up suggested a possible speedup but found selection bias made the size unreliable. Those studies also cannot tell us how many jobs AI displaced.",
+    "status": "hit",
+    "note": "We judged the overall trend. Boston University reports faster growth in output per developer through 2025 and a record 2.5 million US software developers employed in February 2026. Those figures can’t isolate AI’s effect or track individual jobs. METR found mixed results for experienced developers.",
     "source": [
       "Hard Fork · Interview with Dario Amodei, 52:29",
       "https://podscripts.co/podcasts/hard-fork/anthropics-ceo-dario-amodei-on-surviving-the-ai-endgame"
     ],
     "evidence": [
-      "METR · February 2026 productivity follow-up",
-      "https://metr.org/blog/2026-02-24-uplift-update/"
+      "Boston University · Developer jobs and productivity, pp. 2–3",
+      "https://sites.bu.edu/tpri/files/2026/04/TPRI_Report_SW_developers.pdf#page=2"
     ],
     "kind": "forecast",
     "added": true,
-    "id": "dario-174"
+    "id": "dario-174",
+    "previous": "unclear",
+    "alternate": [
+      "METR · February 2026 productivity follow-up",
+      "https://metr.org/blog/2026-02-24-uplift-update/"
+    ],
+    "alternateOutcome": true
   },
   {
     "person": "dario",
@@ -4101,7 +4115,7 @@ function inspect(id,route=true){
   if(route){try{history.replaceState(null,'','#'+id)}catch{ /* Sandboxed preview */ }}
   show(`${portrait(r.person,'Made '+dateStr(r.date))}
   ${r.coauthor?portrait(r.coauthor,'Co-author'):''}
-  <h2 id="modal-heading">${r.title}</h2><div class="when">${badge(r.status)}<span>Target · ${r.due}</span><span>${category[r.kind]}</span></div>
+  <h2 id="modal-heading">${r.title}</h2><div class="when">${badge(r.status)}<span>${r.observedBy?'No deadline · Observed by '+r.observedBy:'Target · '+r.due}</span><span>${category[r.kind]}</span></div>
   <p>${r.note}</p>
   ${r.previous||r.was?'<p class="revision">Revised from '+labels[r.previous||r.was].toLowerCase()+' to '+labels[r.status].toLowerCase()+'.</p>':''}
   <h3>Source</h3>${link(r.source)}${r.alternate&&!r.earlierExample&&!r.alternateOutcome?link(r.alternate):''}
@@ -4126,7 +4140,7 @@ $('help').onclick=$('rules').onclick=()=>show(`
 <h2 id="modal-heading">How it works</h2>
 <p>Select a bar to see the predictions behind it. The table shows the counts behind each percentage.</p>
 <div class="formula">Hit rate = hits ÷ (hits + misses)</div>
-<p>${badge('hit')} The evidence supports the main claim by its original deadline.</p>
+<p>${badge('hit')} The evidence supports the main claim by its original deadline. For a general forecast with no deadline, we can credit a clear trend if the verdict names the period observed.</p>
 <p>${badge('miss')} The deadline passed and the result fell short. A later success or revised deadline leaves the original miss in place.</p>
 <p>${badge('open')} There’s still time or a stated condition hasn’t occurred.</p>
 <p>${badge('unclear')} The evidence or wording leaves room for different verdicts. If the result falls short under every reasonable reading by the deadline, we count a miss. We explain judgment calls on the prediction itself.</p>
