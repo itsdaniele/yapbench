@@ -461,9 +461,9 @@ const predictions = [
     "person": "demis",
     "date": "2016-03-10",
     "due": "No deadline",
-    "title": "AlphaGo could learn from scratch by playing against itself.",
+    "title": "AlphaGo could learn to play Go from scratch using only games against itself.",
     "status": "hit",
-    "note": "AlphaGo Zero skipped the human game library. In 2017, after three days of self-play, it beat the version that defeated Lee Sedol by 100 games to zero.",
+    "note": "In 2017, AlphaGo Zero learned from self-play without studying human games. After three days, it beat the version that defeated Lee Sedol by 100 games to zero. Hassabis gave a timeline for trying the idea and no deadline for success.",
     "source": [
       "The Verge · Interview after AlphaGo’s first wins",
       "https://www.theverge.com/2016/3/10/11192774/demis-hassabis-interview-alphago-google-deepmind-ai"
@@ -473,17 +473,18 @@ const predictions = [
       "https://deepmind.google/blog/alphago-zero-starting-from-scratch/"
     ],
     "id": "demis-002",
-    "kind": "target",
+    "kind": "forecast",
     "short": "AlphaGo could learn entirely by playing itself",
-    "capability": true
+    "capability": true,
+    "observedBy": "2017"
   },
   {
     "person": "demis",
     "date": "2016-03-10",
     "due": "No deadline",
-    "title": "DeepMind’s AI could help diagnose disease from medical images.",
+    "title": "AI could help doctors diagnose disease by interpreting medical images.",
     "status": "hit",
-    "note": "In 2018, DeepMind and Moorfields Eye Hospital showed that AI could detect signs of disease in eye scans and match experts on referral decisions. This was a research result. Clinical use still required further testing.",
+    "note": "In 2018, DeepMind and Moorfields Eye Hospital showed that AI could identify signs of eye disease in scans and match specialists on referral decisions. We credit the research demonstration. Routine clinical use still required testing.",
     "source": [
       "The Verge · Interview after AlphaGo’s first wins",
       "https://www.theverge.com/2016/3/10/11192774/demis-hassabis-interview-alphago-google-deepmind-ai"
@@ -493,30 +494,36 @@ const predictions = [
       "https://deepmind.google/blog/a-major-milestone-for-the-treatment-of-eye-disease/"
     ],
     "id": "demis-003",
-    "kind": "target",
+    "kind": "forecast",
     "short": "AI could spot disease in medical scans",
-    "capability": true
+    "capability": true,
+    "observedBy": "2018"
   },
   {
     "person": "demis",
     "date": "2016-03-10",
-    "due": "2019",
-    "title": "Phone users should notice small AI improvements within three years.",
+    "due": "Mar 2019",
+    "title": "Within two to three years, people should start noticing subtle improvements from AI on their phones.",
     "status": "unclear",
-    "note": "WaveNet changed the Google Assistant voice in 2017, but “noticeable improvements” had no defined benchmark. Almost any software update could have qualified.",
+    "note": "Hassabis was discussing how phones could handle more than preset commands. In 2018, Pixel’s Call Screen let users read what a caller wanted before answering. He never named a feature or a minimum improvement, so the forecast is too broad to score.",
     "source": [
       "The Verge · Interview after AlphaGo’s first wins",
       "https://www.theverge.com/2016/3/10/11192774/demis-hassabis-interview-alphago-google-deepmind-ai"
     ],
     "evidence": [
-      "DeepMind · WaveNet launches in Google Assistant",
-      "https://deepmind.google/blog/wavenet-launches-in-the-google-assistant/"
+      "Google · Call Screen on Pixel 3, October 2018",
+      "https://blog.google/products-and-platforms/devices/pixel/pixel-3-and-device-ai-putting-superpowers-your-pocket/"
     ],
     "id": "demis-004",
     "kind": "forecast",
     "was": "hit",
-    "short": "Smarter phones within three years",
-    "capability": true
+    "short": "Noticeable AI improvements on phones by 2019",
+    "capability": true,
+    "alternate": [
+      "DeepMind · WaveNet launches in Google Assistant",
+      "https://deepmind.google/blog/wavenet-launches-in-the-google-assistant/"
+    ],
+    "alternateOutcome": true
   },
   {
     "person": "demis",
@@ -765,21 +772,26 @@ const predictions = [
   {
     "person": "demis",
     "date": "2026-01-20",
-    "due": "2026",
+    "due": "Dec 2026",
     "title": "Isomorphic Labs now expects its first clinical trials by the end of 2026.",
     "status": "open",
-    "note": "This is a new deadline. The original 2025 prediction remains a miss. In September 2026, Isomorphic Labs described preparations for clinical development. The revised deadline is still ahead.",
+    "note": "In January 2026, Hassabis gave a new end-of-year target for the first human trials. Isomorphic’s president still described the work as preclinical on November 2. This call remains open through December 31, 2026.",
     "source": [
       "Reuters via CNA · Isomorphic’s revised timeline",
       "https://www.channelnewsasia.com/business/google-backed-isomorphic-labs-delays-clinical-trial-timeline-5871841"
     ],
     "evidence": [
-      "Isomorphic Labs · September progress report",
-      "https://www.isomorphiclabs.com/articles/building-a-new-path-to-make-medicines-with-ai"
+      "Bloomberg · Isomorphic’s preclinical status on November 2, 2026",
+      "https://news.bloomberglaw.com/business-and-practice/isomorphic-labs-president-says-ai-will-design-all-drugs-one-day"
     ],
     "id": "demis-017",
     "kind": "milestone",
-    "short": "Isomorphic Labs moves human trials to 2026"
+    "short": "Isomorphic’s revised trial target for December 2026",
+    "alternate": [
+      "Isomorphic Labs · September progress report",
+      "https://www.isomorphiclabs.com/articles/building-a-new-path-to-make-medicines-with-ai"
+    ],
+    "alternateOutcome": true
   },
   {
     "person": "demis",
@@ -3973,6 +3985,77 @@ const predictions = [
       "Axios · December 15 roundup",
       "https://www.axios.com/2026/12/15/dario-amodei-anthropic-2027-ai-warning"
     ]
+  },
+  {
+    "person": "demis",
+    "added": true,
+    "id": "demis-183",
+    "date": "2025-01-23",
+    "due": "Jul–Dec 2025",
+    "kind": "forecast",
+    "capability": true,
+    "status": "hit",
+    "short": "Early AI agents in the second half of 2025",
+    "title": "People could start using early AI agents in the second half of 2025.",
+    "note": "Hassabis described the first versions of assistants that could act for users. In July 2025, ChatGPT agent could navigate websites, run analyses and deliver editable spreadsheets. We count the arrival of those capabilities. He made no claim about how many people would adopt them.",
+    "source": [
+      "Big Technology · Interview with Demis Hassabis, around 38 minutes",
+      "https://www.youtube.com/watch?v=yr0GiSgUvPU&t=2280s"
+    ],
+    "alternate": [
+      "Interview transcript · Question about agents",
+      "https://pickscribe.com/v/yr0GiSgUvPU#:~:text=the%20year%20of%20Agents"
+    ],
+    "evidence": [
+      "OpenAI · ChatGPT agent, July 17, 2025",
+      "https://openai.com/index/introducing-chatgpt-agent/"
+    ]
+  },
+  {
+    "person": "demis",
+    "added": true,
+    "id": "demis-184",
+    "date": "2024-10-21",
+    "due": "Oct 2026",
+    "kind": "milestone",
+    "capability": true,
+    "status": "miss",
+    "short": "DeepMind to solve a major math conjecture by 2026",
+    "title": "Hassabis expected his team to solve a major mathematical conjecture with AI within a couple of years.",
+    "note": "We read “we” as Google DeepMind. Hassabis cited his team’s Math Olympiad result between discussing its materials and weather projects. DeepMind reported solving nine open Erdős problems. We judged those results short of a landmark conjecture by October 2026. OpenAI’s disproof of the unit-distance conjecture would count under a field-wide reading.",
+    "source": [
+      "Financial Times · Interview, question about work outside biology",
+      "https://www.ft.com/content/72d2c2b1-493b-4520-ae10-41c1a7f3b7e4#:~:text=We%20are%20going%20to%20solve%20some%20important%20conjectures"
+    ],
+    "evidence": [
+      "Science · DeepMind’s proof search results, October 2026",
+      "https://doi.org/10.1126/science.ael6628"
+    ],
+    "alternate": [
+      "OpenAI · The unit-distance conjecture, May 2026",
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+    ],
+    "alternateOutcome": true
+  },
+  {
+    "person": "demis",
+    "added": true,
+    "id": "demis-185",
+    "date": "2024-10-21",
+    "due": "Oct 2026",
+    "kind": "milestone",
+    "status": "miss",
+    "short": "Isomorphic’s first trials by October 2026",
+    "title": "In October 2024, Hassabis hoped an Isomorphic Labs drug would enter human trials within a couple of years.",
+    "note": "We interpret “a couple of years” as two years from the October 2024 interview. On November 2, 2026, Isomorphic’s president said the work was still preclinical. We score this estimate separately from the 2025 target and the revised December 2026 deadline.",
+    "source": [
+      "Financial Times · Interview, discussion of six drug programs",
+      "https://www.ft.com/content/72d2c2b1-493b-4520-ae10-41c1a7f3b7e4#:~:text=I%20hope%20we%20will%20have%20something%20in%20the%20clinic"
+    ],
+    "evidence": [
+      "Bloomberg · Isomorphic’s preclinical status on November 2, 2026",
+      "https://news.bloomberglaw.com/business-and-practice/isomorphic-labs-president-says-ai-will-design-all-drugs-one-day"
+    ]
   }
 ];
 
@@ -4222,7 +4305,7 @@ $('help').onclick=$('rules').onclick=()=>show(`
 <h3>What counts?</h3>
 <p><b>Overall</b> combines <b>General</b> forecasts about science, technology and society with <b>Milestones</b> such as landing on Mars, proving a new capability or deploying driverless cars at scale. A speaker’s own company can make the attempt.</p>
 <p><b>AI capabilities</b> covers what AI systems can do across both groups, including robotics and autonomous driving.</p>
-<p>Routine releases, product access, financial targets and undated company plans stay in the archive. They earn no points. Only hits and misses enter the hit rate.</p>
+<p>We can credit a demonstrated AI capability even when the speaker’s own lab proves it. Routine releases, product access, financial targets and undated rollout plans stay in the archive. Only hits and misses enter the hit rate.</p>
 <h3>Read the fine print</h3>
 <p>We paraphrase public remarks. Specific milestones can count separately, including revised deadlines. We keep the original deadline on record. A demonstration can settle a claim about a demo, but it can’t prove widespread use.</p>
 <p>A joint call appears once in the log and counts once for each co-author on the board. We rank on exact values and round for display. Ties share a rank. The archive is curated and the samples differ in size and difficulty. High miss counts can reflect more coverage.</p>
@@ -4231,7 +4314,7 @@ $('audit').onclick=()=>{
   const calls=scoped(), changes=calls.filter(x=>x.was||x.previous);
   const milestones=predictions.filter(x=>x.kind==='milestone').length;
   show(`<h2 id="modal-heading">What changed?</h2>
-  <p>The leaderboard now includes ${milestones} dated technical milestones from the existing archive. A million driverless taxis on the road counts. A date for subscribers to get a new feature stays out.</p>
+  <p>The leaderboard now includes ${milestones} dated technical milestones. A million driverless taxis on the road counts. A date for subscribers to get a new feature stays out.</p>
   <p>Each deadline stands on its own. For example, Neuralink missed its target for a first human implant in 2023 even though it reached that milestone in 2024.</p>
   <h3>${scopes[$('scope').value]}</h3>
   <p>This selection contains ${calls.length} predictions. The chart, log and data download all use this selection.</p>
