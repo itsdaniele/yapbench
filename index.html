@@ -2908,10 +2908,10 @@ const predictions = [
   {
     "person": "sam",
     "date": "2026-08-26",
-    "due": "Dec 2026",
+    "due": "Dec 31, 2026",
     "title": "OpenAI will have an internal system Altman considers AGI by the end of 2026.",
-    "status": "open",
-    "note": "TIME reported that Altman did not yet consider the milestone reached in August. This call concerns his own assessment of an internal system, a narrower test than outside agreement on AGI.",
+    "status": "miss",
+    "note": "We scored this as a miss on December 16, 2026, ahead of the December 31 deadline. We couldn’t verify that Altman considered any internal system AGI. OpenAI’s December model announcement doesn’t establish his personal assessment.",
     "source": [
       "TIME · Inside OpenAI’s Reboot",
       "https://time.com/article/2026/08/26/openai-sam-altman-interview/"
@@ -2920,7 +2920,13 @@ const predictions = [
     "kind": "milestone",
     "added": true,
     "short": "AGI inside OpenAI by the end of 2026",
-    "capability": true
+    "capability": true,
+    "previous": "open",
+    "evidence": [
+      "OpenAI · December 11 model announcement",
+      "https://openai.com/index/introducing-gpt-6-3-astra/"
+    ],
+    "contextOnly": true
   },
   {
     "person": "sam",
@@ -4276,7 +4282,7 @@ function inspect(id,route=true){
   <p>${r.note}</p>
   ${r.previous||r.was?'<p class="revision">Revised from '+labels[r.previous||r.was].toLowerCase()+' to '+labels[r.status].toLowerCase()+'.</p>':''}
   <h3>Source</h3>${link(r.source)}${r.alternate&&!r.earlierExample&&!r.alternateOutcome?link(r.alternate):''}
-  ${r.evidence?'<h3>'+(['open','unclear'].includes(r.status)?'Further reading':'Outcome')+'</h3>'+link(r.evidence):''}
+  ${r.evidence?'<h3>'+(r.contextOnly?'Context':['open','unclear'].includes(r.status)?'Further reading':'Outcome')+'</h3>'+link(r.evidence):''}
   ${r.earlierExample||r.alternateOutcome?link(r.alternate):''}
   <div class="actions"><button class="key" id="copy">${icon('link')}Copy link</button><button class="key gold" id="another">${icon('dice')}Random pick</button></div>`);
   if(location.protocol==='file:')$('copy').hidden=true;
@@ -4298,7 +4304,7 @@ $('help').onclick=$('rules').onclick=()=>show(`
 <p>Select a bar to see the predictions behind it. The table shows the counts behind each percentage.</p>
 <div class="formula">Hit rate = hits ÷ (hits + misses)</div>
 <p>${badge('hit')} The evidence supports the main claim within any time limit the speaker gave.</p>
-<p>${badge('miss')} The result fell short. If a deadline was missed, a later success or revised deadline leaves the original miss in place.</p>
+<p>${badge('miss')} The result fell short. A later success doesn’t erase a missed deadline. If we score a call early, the note gives the review date and our reasoning.</p>
 <p>${badge('open')} There’s still time or a stated condition hasn’t occurred.</p>
 <p>${badge('unclear')} The evidence or wording leaves room for different verdicts. If the result falls short under every reasonable reading by the deadline, we count a miss. We explain judgment calls on the prediction itself.</p>
 <p>For general forecasts without a deadline, we show when the result was observed or mark a dated editorial call. Both count in the score. We can revisit editorial calls as evidence changes.</p>
