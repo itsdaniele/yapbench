@@ -1222,15 +1222,15 @@ const predictions = [
     "date": "2021-03-16",
     "due": "Mar 2026",
     "title": "AI will read legal documents within five years.",
-    "status": "unclear",
-    "note": "LawGeex tested AI contract review on nondisclosure agreements in 2018. Later tools like Harvey went further, but the 2021 prediction gave no new test for what reading a legal document would involve.",
+    "status": "hit",
+    "note": "By March 2026, Harvey could compare hundreds of contracts and flag important discrepancies. Earlier tools reviewed narrower documents such as nondisclosure agreements. We count the broader contract analysis as reading legal documents.",
     "source": [
-      "Sam Altman · Moore’s Law for Everything",
+      "Sam Altman · Moore’s Law for Everything, paragraph 3",
       "https://moores.samaltman.com/"
     ],
     "evidence": [
-      "Law Gazette · Contract review in 2018",
-      "https://www.lawgazette.co.uk/news/algorithm-takes-seconds-over-contracts/5064983.article"
+      "OpenAI · Harvey’s contract analysis",
+      "https://openai.com/index/harvey/"
     ],
     "id": "sam-041",
     "earlierExample": true,
@@ -1238,25 +1238,26 @@ const predictions = [
     "short": "AI reading legal documents by 2026",
     "was": "hit",
     "alternate": [
-      "OpenAI · Harvey’s contract analysis",
-      "https://openai.com/index/harvey/"
+      "Law Gazette · Contract review in 2018",
+      "https://www.lawgazette.co.uk/news/algorithm-takes-seconds-over-contracts/5064983.article"
     ],
-    "capability": true
+    "capability": true,
+    "previous": "unclear"
   },
   {
     "person": "sam",
     "date": "2021-03-16",
     "due": "Mar 2026",
     "title": "AI will give medical advice within five years.",
-    "status": "unclear",
-    "note": "Before the essay appeared, Babylon’s chatbot already offered advice about when to see a doctor. Later models answered more varied questions. Altman gave no standard for how broad or reliable their advice would need to be.",
+    "status": "hit",
+    "note": "In 2023, researchers asked ChatGPT 195 patient questions from an online forum and evaluated its replies alongside doctors’ answers. The replies included medical advice. Altman set no clinical accuracy standard, and this result doesn’t establish that patients can safely rely on it.",
     "source": [
-      "Sam Altman · Moore’s Law for Everything",
+      "Sam Altman · Moore’s Law for Everything, paragraph 3",
       "https://moores.samaltman.com/"
     ],
     "evidence": [
-      "BMJ · Automated triage advice in 2020",
-      "https://www.bmj.com/content/368/bmj.m815"
+      "JAMA Internal Medicine · Patient questions and chatbot answers",
+      "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2804309"
     ],
     "id": "sam-042",
     "earlierExample": true,
@@ -1264,25 +1265,26 @@ const predictions = [
     "short": "AI giving medical advice by 2026",
     "was": "hit",
     "alternate": [
-      "JAMA Internal Medicine · Chatbot and physician answers",
-      "https://pubmed.ncbi.nlm.nih.gov/37115527/"
+      "BMJ · Automated triage advice in 2020",
+      "https://www.bmj.com/content/368/bmj.m815"
     ],
-    "capability": true
+    "capability": true,
+    "previous": "unclear"
   },
   {
     "person": "sam",
     "date": "2021-03-16",
     "due": "Mar 2031",
     "title": "AI will do assembly-line work within a decade.",
-    "status": "unclear",
-    "note": "Machine learning already helped test batteries on assembly lines in 2019. A humanoid later handled sheet metal at BMW, but the forecast never specified a physical task or a level of autonomy.",
+    "status": "open",
+    "note": "In 2025, a humanoid robot positioned sheet metal for welding during a ten-month trial at BMW. We’re looking for routine production use beyond a pilot. The original prediction leaves room for judgment about scale, and the window runs through March 2031.",
     "source": [
-      "Sam Altman · Moore’s Law for Everything",
+      "Sam Altman · Moore’s Law for Everything, paragraph 3",
       "https://moores.samaltman.com/"
     ],
     "evidence": [
-      "Assembly · Machine learning in manufacturing in 2019",
-      "https://www.assemblymag.com/articles/94977-ai-and-machine-learning-in-manufacturing"
+      "BMW Group · Figure 02 on the production line",
+      "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html"
     ],
     "id": "sam-043",
     "earlierExample": true,
@@ -1290,25 +1292,26 @@ const predictions = [
     "short": "AI doing assembly-line work by 2031",
     "was": "hit",
     "alternate": [
-      "BMW Group · Figure 02 on the production line",
-      "https://www.bmwgroup.com/en/news/general/2026/humanoid-robot-in-leipzig.html"
+      "Assembly · Machine learning in manufacturing in 2019",
+      "https://www.assemblymag.com/articles/94977-ai-and-machine-learning-in-manufacturing"
     ],
-    "capability": true
+    "capability": true,
+    "previous": "unclear"
   },
   {
     "person": "sam",
     "date": "2021-03-16",
     "due": "Mar 2031",
     "title": "AI could become a companion within a decade.",
-    "status": "unclear",
-    "note": "People were already using Replika for companionship in 2020. The essay gave no adoption threshold or new ability that would distinguish later companions from those earlier chatbots.",
+    "status": "open",
+    "note": "In a 2025 US survey, 72% of teens had tried AI companions and 52% used them at least a few times a month. We’re keeping this open through March 2031 to see whether regular use develops into lasting companionship.",
     "source": [
-      "Sam Altman · Moore’s Law for Everything",
+      "Sam Altman · Moore’s Law for Everything, paragraph 3",
       "https://moores.samaltman.com/"
     ],
     "evidence": [
-      "Chatham House · Replika in 2020",
-      "https://www.chathamhouse.org/publications/the-world-today/2020-02/not-quite-human"
+      "Common Sense Media · Teen survey (PDF)",
+      "https://www.commonsensemedia.org/sites/default/files/research/talk-trust-and-trade-offs_2025_toplines.pdf"
     ],
     "id": "sam-044",
     "earlierExample": true,
@@ -1316,10 +1319,11 @@ const predictions = [
     "short": "AI companions could arrive by 2031",
     "was": "hit",
     "alternate": [
-      "Common Sense Media · Teen survey (PDF)",
-      "https://www.commonsensemedia.org/sites/default/files/research/talk-trust-and-trade-offs_2025_toplines.pdf"
+      "Chatham House · Replika in 2020",
+      "https://www.chathamhouse.org/publications/the-world-today/2020-02/not-quite-human"
     ],
-    "capability": true
+    "capability": true,
+    "previous": "unclear"
   },
   {
     "person": "sam",
@@ -2656,15 +2660,15 @@ const predictions = [
     "date": "2019-01-05",
     "due": "2025",
     "title": "By 2025, many people working in AI will feel that AGI is within reach.",
-    "status": "unclear",
-    "note": "The deadline passed. Individual lab leaders expressed confidence, but neither “many” nor “within reach” has a defined threshold. This was about expectations in the field, not the actual arrival of AGI.",
+    "status": "miss",
+    "note": "We read “many” as broad confidence across the field. Some lab leaders were optimistic, but 76% of respondents to AAAI’s 2025 survey doubted that scaling current approaches would produce AGI. That question covered one route to AGI, so the verdict is an editorial judgment about the mood in the field.",
     "source": [
       "Sam Altman · 2025 forecasts on X",
       "https://x.com/sama/status/1081584255510155264"
     ],
     "evidence": [
-      "Sam Altman · One lab’s view in January 2025",
-      "https://blog.samaltman.com/reflections"
+      "AAAI · 2025 survey on general intelligence, p. 63",
+      "https://aaai.org/wp-content/uploads/2025/03/AAAI-2025-PresPanel-Report-Digital-3.7.25.pdf#page=63"
     ],
     "alternate": [
       "Etak Labs · Archived 2019 post",
@@ -2673,7 +2677,8 @@ const predictions = [
     "id": "sam-118",
     "kind": "forecast",
     "added": true,
-    "short": "AGI could feel within reach by 2025"
+    "short": "AGI could feel within reach by 2025",
+    "previous": "unclear"
   },
   {
     "person": "sam",
@@ -2756,7 +2761,7 @@ const predictions = [
     "due": "2025",
     "title": "An OpenAI model might rank first in competitive programming by year-end.",
     "status": "unclear",
-    "note": "OpenAI solved all 12 problems in an exhibition at the 2025 ICPC World Finals. A perfect contest result does not establish first place on the individual ranking Altman was discussing. The original benchmark remains unverified.",
+    "note": "Altman put OpenAI around 50th on an internal benchmark and said “maybe we’ll hit number one by the end of this year.” Its system solved all 12 problems in an exhibition at the ICPC World Finals. That separate event leaves the original ranking unverified.",
     "source": [
       "OfficeChai · Altman on competitive programming",
       "https://officechai.com/ai/an-ai-will-be-the-worlds-best-programmer-by-the-end-of-2025-openai-ceo-sam-altman/"
@@ -3406,18 +3411,23 @@ const predictions = [
     "short": "AI search will challenge Google",
     "title": "Language models will pose a serious challenge to Google Search within a few years.",
     "status": "unclear",
-    "note": "Apple reported a drop in Safari searches and pointed to AI alternatives. Altman gave no market-share threshold for a serious challenge, and Google disputed a broader decline.",
+    "note": "ChatGPT Search retrieves live web results and cites sources. It averaged 41.3 million monthly active users in the EU over the six months to March 2025. Altman gave no test for a “serious challenge” to Google, and the usage figures alone don’t establish how many searches moved away from Google.",
     "source": [
       "Greylock · AI for the Next Era",
       "https://greylock.com/blog/sam-altman-ai-for-the-next-era/"
     ],
     "evidence": [
-      "The Verge · Apple’s search testimony and Google’s response",
-      "https://www.theverge.com/news/662725/google-search-safari-ai-apple-eddy-cue-testimony"
+      "TechCrunch · ChatGPT Search usage in the EU",
+      "https://techcrunch.com/2025/04/21/chatgpt-search-is-growing-quickly-in-europe-openai-data-suggests/"
     ],
     "kind": "forecast",
     "added": true,
-    "id": "sam-157"
+    "id": "sam-157",
+    "alternate": [
+      "OpenAI · How ChatGPT Search works",
+      "https://openai.com/index/introducing-chatgpt-search/"
+    ],
+    "alternateOutcome": true
   },
   {
     "person": "sam",
@@ -3425,8 +3435,8 @@ const predictions = [
     "due": "No deadline",
     "short": "Models that move between different media",
     "title": "AI models will soon work fluidly across different kinds of media.",
-    "status": "unclear",
-    "note": "GPT-4o could handle text, sound and images in one model in 2024. The forecast did not specify which combinations would count. Earlier models like DALL·E already bridged text and images in 2021.",
+    "status": "hit",
+    "note": "By May 2024, GPT-4o could process text, images and audio together in a single model. That combination went beyond the text-to-image tools available when Altman spoke in 2022.",
     "source": [
       "Greylock · AI for the Next Era",
       "https://greylock.com/blog/sam-altman-ai-for-the-next-era/"
@@ -3442,7 +3452,10 @@ const predictions = [
     ],
     "added": true,
     "id": "sam-158",
-    "capability": true
+    "capability": true,
+    "previous": "unclear",
+    "observedBy": "2024",
+    "alternateOutcome": true
   },
   {
     "person": "sam",
@@ -3491,8 +3504,8 @@ const predictions = [
     "due": "No deadline",
     "short": "Talking AI assistants will answer questions",
     "title": "ChatGPT-style assistants will soon talk with users, answer questions and give advice.",
-    "status": "unclear",
-    "note": "Inflection’s Pi offered spoken conversations and advice by 2023. Altman said “soon” without giving a time window or identifying what would distinguish this capability from existing voice assistants. We leave the timing unscored.",
+    "status": "hit",
+    "note": "Pi offered two-way voice conversations, answered questions and gave advice by July 2023. That was within eight months of ChatGPT’s launch, which we count as “soon.”",
     "source": [
       "Sam Altman · ChatGPT launch thread on X",
       "https://x.com/sama/status/1598038818472759297"
@@ -3509,7 +3522,9 @@ const predictions = [
     "added": true,
     "id": "sam-161",
     "capability": true,
-    "previous": "hit"
+    "previous": "unclear",
+    "was": "hit",
+    "observedBy": "2023"
   },
   {
     "person": "sam",
@@ -3517,8 +3532,8 @@ const predictions = [
     "due": "No deadline",
     "short": "Assistants that actually do tasks",
     "title": "ChatGPT-style assistants will progress from answering questions to taking action for users.",
-    "status": "unclear",
-    "note": "Claude could click and type on a user’s behalf by 2024. Altman said this would happen “later” and did not specify a task or a deadline. The example illustrates progress but leaves no clear test of his timing.",
+    "status": "hit",
+    "note": "In October 2024, Claude could follow instructions to move a cursor, click and type in other software. Those actions satisfy the forecast that an assistant would carry out tasks for users.",
     "source": [
       "Sam Altman · ChatGPT launch thread on X",
       "https://x.com/sama/status/1598038818472759297"
@@ -3535,7 +3550,9 @@ const predictions = [
     "added": true,
     "id": "sam-162",
     "capability": true,
-    "previous": "hit"
+    "previous": "unclear",
+    "was": "hit",
+    "observedBy": "2024"
   },
   {
     "person": "sam",
@@ -3559,8 +3576,8 @@ const predictions = [
     "due": "No deadline",
     "short": "Can $10 million rival OpenAI?",
     "title": "A three-engineer startup with $10 million won’t be able to rival OpenAI in foundation-model training.",
-    "status": "unclear",
-    "note": "DeepSeek’s often-cited $5.6 million figure covers training compute. Stanford found that the full development cost was undisclosed. That figure alone cannot settle the claim about a small team’s entire budget.",
+    "status": "hit",
+    "note": "As of December 2026, we found no verified example of three engineers matching OpenAI’s foundation models on a total budget of $10 million. DeepSeek’s $5.6 million figure covered training compute and excluded earlier research. This verdict can change if a qualifying example emerges.",
     "source": [
       "Rest of World · Delhi interview and clarification",
       "https://restofworld.org/2023/sam-altmans-india/"
@@ -3571,7 +3588,9 @@ const predictions = [
     ],
     "kind": "forecast",
     "added": true,
-    "id": "sam-164"
+    "id": "sam-164",
+    "previous": "unclear",
+    "judgedOn": "2026-12-16"
   },
   {
     "person": "sam",
@@ -3600,20 +3619,27 @@ const predictions = [
     "due": "No deadline",
     "short": "Superhuman persuasion before general intelligence",
     "title": "AI will become superhuman at persuasion well before it becomes superhuman at general intelligence.",
-    "status": "unclear",
-    "note": "A 2025 debate study found an advantage for GPT-4 when it received personal information about opponents. Beating typical participants under those conditions does not establish superiority over the best human persuaders.",
+    "status": "miss",
+    "note": "A 2026 preprint found that AI outperformed elite debaters in text chats. The advantage disappeared when researchers matched message length and writing speed. We judged that test too narrow to establish superhuman persuasion in general. Altman gave a sequence of events without a calendar deadline.",
     "source": [
       "Sam Altman · Persuasion forecast on X",
       "https://x.com/sama/status/1716972815960961174"
     ],
     "evidence": [
-      "Nature · AI in online debates",
-      "https://www.nature.com/articles/d41586-025-01599-7"
+      "2026 preprint · AI systems out-persuade expert humans",
+      "https://arxiv.org/abs/2606.16475"
     ],
     "kind": "forecast",
     "added": true,
     "id": "sam-166",
-    "capability": true
+    "capability": true,
+    "previous": "unclear",
+    "judgedOn": "2026-12-16",
+    "alternate": [
+      "Nature · AI in online debates",
+      "https://www.nature.com/articles/d41586-025-01599-7"
+    ],
+    "alternateOutcome": true
   },
   {
     "person": "sam",
@@ -4159,9 +4185,11 @@ function inspect(id,route=true){
   const r=predictions.find(x=>x.id===id);
   if(!r)return;
   if(route){try{history.replaceState(null,'','#'+id)}catch{ /* Sandboxed preview */ }}
+  const timing=r.judgedOn?'No deadline · Editorial call on '+dateStr(r.judgedOn)
+    :r.observedBy?'No deadline · Observed by '+r.observedBy:'Target · '+r.due;
   show(`${portrait(r.person,'Made '+dateStr(r.date))}
   ${r.coauthor?portrait(r.coauthor,'Co-author'):''}
-  <h2 id="modal-heading">${r.title}</h2><div class="when">${badge(r.status)}<span>${r.observedBy?'No deadline · Observed by '+r.observedBy:'Target · '+r.due}</span><span>${category[r.kind]}</span></div>
+  <h2 id="modal-heading">${r.title}</h2><div class="when">${badge(r.status)}<span>${timing}</span><span>${category[r.kind]}</span></div>
   <p>${r.note}</p>
   ${r.previous||r.was?'<p class="revision">Revised from '+labels[r.previous||r.was].toLowerCase()+' to '+labels[r.status].toLowerCase()+'.</p>':''}
   <h3>Source</h3>${link(r.source)}${r.alternate&&!r.earlierExample&&!r.alternateOutcome?link(r.alternate):''}
@@ -4186,10 +4214,11 @@ $('help').onclick=$('rules').onclick=()=>show(`
 <h2 id="modal-heading">How it works</h2>
 <p>Select a bar to see the predictions behind it. The table shows the counts behind each percentage.</p>
 <div class="formula">Hit rate = hits ÷ (hits + misses)</div>
-<p>${badge('hit')} The evidence supports the main claim by its original deadline. For a general forecast with no deadline, we can credit a clear trend if the verdict names the period observed.</p>
-<p>${badge('miss')} The deadline passed and the result fell short. A later success or revised deadline leaves the original miss in place.</p>
+<p>${badge('hit')} The evidence supports the main claim within any time limit the speaker gave.</p>
+<p>${badge('miss')} The result fell short. If a deadline was missed, a later success or revised deadline leaves the original miss in place.</p>
 <p>${badge('open')} There’s still time or a stated condition hasn’t occurred.</p>
 <p>${badge('unclear')} The evidence or wording leaves room for different verdicts. If the result falls short under every reasonable reading by the deadline, we count a miss. We explain judgment calls on the prediction itself.</p>
+<p>For general forecasts without a deadline, we show when the result was observed or mark a dated editorial call. Both count in the score. We can revisit editorial calls as evidence changes.</p>
 <h3>What counts?</h3>
 <p><b>Overall</b> combines <b>General</b> forecasts about science, technology and society with <b>Milestones</b> such as landing on Mars, proving a new capability or deploying driverless cars at scale. A speaker’s own company can make the attempt.</p>
 <p><b>AI capabilities</b> covers what AI systems can do across both groups, including robotics and autonomous driving.</p>
