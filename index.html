@@ -4267,9 +4267,9 @@ const predictions = [
     "person": "gary",
     "date": "2022-11-22",
     "due": "No deadline",
-    "title": "Large language models won’t bring a big immediate improvement to assistants like Alexa.",
-    "status": "hit",
-    "note": "Amazon announced the conversational Alexa+ in February 2025, more than two years later. We count that wait as enough to support his near-term prediction about consumer assistants.",
+    "title": "Conversational AI won’t be reliable enough for Amazon to deploy at scale anytime soon.",
+    "status": "unclear",
+    "note": "In November 2022 Marcus questioned whether Amazon could run this reliably at scale. Amazon announced Alexa+ in February 2025. He gave no deadline for “soon” and the announcement alone doesn’t establish reliability.",
     "source": [
       "Marcus on AI · Why assistants stalled · Author’s comment",
       "https://garymarcus.substack.com/p/how-come-smart-assistants-have-virtually"
@@ -4280,18 +4280,18 @@ const predictions = [
     ],
     "id": "gary-196",
     "kind": "forecast",
-    "short": "Alexa won’t get much smarter anytime soon",
+    "short": "Alexa won’t be ready for reliable AI chat soon",
     "added": true,
     "capability": true,
-    "observedBy": "2025"
+    "previous": "hit"
   },
   {
     "person": "gary",
     "date": "2022-12-25",
-    "due": "GPT-4 debut",
-    "title": "GPT-4 will still produce convincing falsehoods even as its benchmark scores improve.",
+    "due": "GPT-4 debut and 2025",
+    "title": "Even as models improve, AI will keep presenting invented facts as true.",
     "status": "hit",
-    "note": "OpenAI’s 2023 technical report documented stronger exam results and said GPT-4 still hallucinated facts and made reasoning errors.",
+    "note": "Marcus made this call about GPT-4 in December 2022 and repeated it for generative AI in January 2025. OpenAI documented hallucinations in its GPT-4 report and again in September 2025. We count the two statements as one hit.",
     "source": [
       "Marcus on AI · Expecting GPT-4 · Point 3",
       "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting"
@@ -4302,9 +4302,17 @@ const predictions = [
     ],
     "id": "gary-197",
     "kind": "forecast",
-    "short": "GPT-4 will still make things up",
+    "short": "AI will keep making up convincing answers",
     "added": true,
-    "capability": true
+    "capability": true,
+    "alternate": [
+      "Marcus on AI · 2025 forecast #7",
+      "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
+    ],
+    "additionalEvidence": [
+      "OpenAI · Why language models hallucinate",
+      "https://openai.com/index/why-language-models-hallucinate/"
+    ]
   },
   {
     "person": "gary",
@@ -4397,7 +4405,7 @@ const predictions = [
     "due": "2025",
     "title": "Hallucinations will remain a serious problem for generative AI in 2025.",
     "status": "hit",
-    "note": "In September 2025, OpenAI documented how even its newer models could confidently invent answers to factual questions. The problem persisted more than two years after GPT-4.",
+    "note": "We group this 2025 forecast with Marcus’s 2022 prediction about GPT-4 hallucinations. They count as a single hit.",
     "source": [
       "Marcus on AI · 2025 forecast #7",
       "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
@@ -4407,18 +4415,19 @@ const predictions = [
       "https://openai.com/index/why-language-models-hallucinate/"
     ],
     "id": "gary-202",
-    "kind": "forecast",
+    "kind": "target",
     "short": "AI will keep inventing facts in 2025",
     "added": true,
-    "capability": true
+    "capability": true,
+    "mergedInto": "gary-197"
   },
   {
     "person": "gary",
     "date": "2025-01-01",
     "due": "2025",
-    "title": "In 2025, AI agents will still be unreliable across a broad range of work tasks.",
+    "title": "In 2025, AI agents will still be unreliable except perhaps in very narrow use cases.",
     "status": "hit",
-    "note": "In TheAgentCompany’s simulated workplace, the best agent in the 2025 paper finished about 30% of tasks on its own. The work included browsing, writing code and talking to coworkers.",
+    "note": "The best agent in TheAgentCompany paper finished 30.3% of 175 simulated workplace tasks on its own. In December, GPT-5.2 Thinking scored 98.7% on a focused telecom support test and 55.6% on a software engineering test. The tests differ, but the strong result in one specialty fits the exception Marcus allowed.",
     "source": [
       "Marcus on AI · 2025 forecast #9",
       "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
@@ -4431,7 +4440,12 @@ const predictions = [
     "kind": "forecast",
     "short": "AI agents will struggle outside narrow tasks",
     "added": true,
-    "capability": true
+    "capability": true,
+    "alternate": [
+      "OpenAI · GPT-5.2, December 2025 evaluations",
+      "https://openai.com/index/introducing-gpt-5-2/"
+    ],
+    "alternateOutcome": true
   },
   {
     "person": "gary",
@@ -4501,7 +4515,7 @@ const predictions = [
     "due": "2025",
     "title": "Rising electricity demand from AI will put more pressure on power supplies in 2025.",
     "status": "hit",
-    "note": "The IEA measured a 17% jump in data center electricity use in 2025, with even faster growth at AI facilities. Global electricity demand grew 3%.",
+    "note": "We excluded this call because Marcus gave no minimum increase that would make it a demanding forecast. The IEA measured a 17% jump in data center electricity use in 2025, with even faster growth at AI facilities. Global electricity demand grew 3%.",
     "source": [
       "Marcus on AI · 2025 forecast #15",
       "https://garymarcus.substack.com/p/25-ai-predictions-for-2025-from-marcus"
@@ -4511,7 +4525,7 @@ const predictions = [
       "https://www.iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions"
     ],
     "id": "gary-207",
-    "kind": "forecast",
+    "kind": "target",
     "short": "AI’s electricity demand will keep climbing",
     "added": true
   },
@@ -4561,7 +4575,7 @@ const predictions = [
     "due": "GPT-5 debut",
     "title": "GPT-5 will deliver a large jump in capability over GPT-4.",
     "status": "hit",
-    "note": "We count the gains in math and coding. OpenAI reported 94.6% on AIME 2025 without tools and 74.9% on SWE-bench Verified, both state-of-the-art results at launch. Marcus also warned that it would still make mistakes.",
+    "note": "Marcus expected a big performance jump while arguing that familiar reasoning errors would persist. He even reused much of his GPT-4 essay to make that point. We scored the opening comparison on math and coding, where GPT-5 set records at launch. He gave no threshold for the size of the jump.",
     "source": [
       "Marcus on AI · Expecting GPT-5",
       "https://garymarcus.substack.com/p/what-to-expect-when-youre-expecting-62e"
@@ -4902,7 +4916,7 @@ function inspect(id,route=true){
   ${r.previous||r.was?'<p class="revision">Revised from '+labels[r.previous||r.was].toLowerCase()+' to '+labels[r.status].toLowerCase()+'.</p>':''}
   <h3>Source</h3>${link(r.source)}${r.alternate&&!r.earlierExample&&!r.alternateOutcome?link(r.alternate):''}
   ${r.evidence?'<h3>'+(r.contextOnly?'Context':['open','unclear'].includes(r.status)?'Further reading':'Outcome')+'</h3>'+link(r.evidence):''}
-  ${r.earlierExample||r.alternateOutcome?link(r.alternate):''}
+  ${r.earlierExample||r.alternateOutcome?link(r.alternate):''}${r.additionalEvidence?link(r.additionalEvidence):''}
   <div class="actions"><button class="key" id="copy">${icon('link')}Copy link</button><button class="key gold" id="another">${icon('dice')}Random pick</button></div>`);
   if(location.protocol==='file:')$('copy').hidden=true;
   $('copy').onclick=async()=>{
@@ -4939,7 +4953,7 @@ $('audit').onclick=()=>{
   const calls=scoped(), changes=calls.filter(x=>x.was||x.previous);
   const milestones=predictions.filter(x=>x.kind==='milestone').length;
   show(`<h2 id="modal-heading">What changed?</h2>
-  <p>Gary Marcus joins the board with ${predictions.filter(x=>x.person==='gary'&&x.kind!=='target').length} forecasts. We track the five tests he proposed to Elon Musk separately and count no extra point for the bet itself.</p>
+  <p>Gary Marcus joins the board with ${predictions.filter(x=>x.person==='gary'&&x.kind!=='target').length} forecasts. We count his two warnings about hallucinations as one prediction. His forecast of rising electricity use stays in the archive because he gave no minimum increase.</p>
   <p>The leaderboard now includes ${milestones} dated technical milestones. A million driverless taxis on the road counts. A date for subscribers to get a new feature stays out.</p>
   <p>Each deadline stands on its own. For example, Neuralink missed its target for a first human implant in 2023 even though it reached that milestone in 2024.</p>
   <h3>${scopes[$('scope').value]}</h3>
@@ -4959,7 +4973,8 @@ document.querySelector('.close').onclick=()=>modal.close();
 modal.onclick=e=>{if(e.target===modal)modal.close()};
 modal.onclose=()=>{if(predictions.some(p=>'#'+p.id===location.hash))history.replaceState(null,'',location.href.split('#')[0])};
 function route(){
-  const item=predictions.find(x=>'#'+x.id===location.hash);
+  const linked=predictions.find(x=>'#'+x.id===location.hash);
+  const item=linked?.mergedInto?predictions.find(x=>x.id===linked.mergedInto):linked;
   if(!item)return;
   if(item.kind!=='target'&&!scoped().includes(item)){
     $('scope').value='main';
